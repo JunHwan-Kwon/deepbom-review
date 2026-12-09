@@ -7,7 +7,7 @@ import { capabilities, prepare, runReview, verifyBundle } from '../lib/review.mj
 import { importEvaluation } from '../lib/evaluation.mjs';
 import { engineEntry } from '../lib/engine.mjs';
 
-const help = `DEEPBOM Review 0.1.0 (preview; Node.js 20+)
+const help = `DEEPBOM Review 0.1.1 (preview; Node.js 20+)
 
 deepbom-review capabilities
 deepbom-review prepare --baseline FILE --candidate FILE --policy FILE --change TEXT --out request.json

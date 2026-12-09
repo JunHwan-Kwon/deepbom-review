@@ -1,6 +1,6 @@
 # DEEPBOM Review
 
-Local candidate review for AI agents, Microsoft Olive and MLflow. **0.1.0 preview** uses the published **DEEPBOM 1.103.0** analyzer. An agent creates a candidate; this package checks its static evidence and externally measured results against a fixed policy, then saves an **accept / reject / hold** evidence ZIP.
+Local candidate review for AI agents, Microsoft Olive and MLflow. **0.1.0 preview** uses the published **DEEPBOM 2.6.7** analyzer. An agent creates a candidate; this package checks its static evidence and externally measured results against a fixed policy, then saves an **accept / reject / hold** evidence ZIP.
 
 The preview accepts same-format, single-file **ONNX with embedded weights** or **TFLite**, up to 128 MiB per model. It does not train, optimize, benchmark, execute model code, or deploy a model. Olive and your evaluator perform those jobs separately. Other artifact formats and multi-file models remain available in the general DEEPBOM analyzer but are outside this review workflow.
 
@@ -9,11 +9,11 @@ The preview accepts same-format, single-file **ONNX with embedded weights** or *
 Requires Node.js 20+ on Windows, macOS or Linux. Install the versioned public GitHub package:
 
 ```sh
-npm install -g github:JunHwan-Kwon/deepbom-review#v0.1.0
+npm install -g github:JunHwan-Kwon/deepbom-review#v0.1.1
 deepbom-review capabilities
 ```
 
-Alternatively download [deepbom-review-0.1.0.zip](https://github.com/JunHwan-Kwon/deepbom-review/releases/tag/v0.1.0), compare its SHA-256 with `SHA256SUMS`, extract it, and run `node bin/deepbom-review.mjs --help`. The ZIP includes its npm dependencies and their licenses; no dependency download is needed for that path. Node.js is still required. This preview is distributed through GitHub, not a claimed npm registry or Microsoft marketplace listing.
+Alternatively download [deepbom-review-0.1.1.zip](https://github.com/JunHwan-Kwon/deepbom-review/releases/tag/v0.1.0), compare its SHA-256 with `SHA256SUMS`, extract it, and run `node bin/deepbom-review.mjs --help`. The ZIP includes its npm dependencies and their licenses; no dependency download is needed for that path. Node.js is still required. This preview is distributed through GitHub, not a claimed npm registry or Microsoft marketplace listing.
 
 ## Connect GitHub Copilot
 

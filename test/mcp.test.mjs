@@ -28,7 +28,7 @@ test('stdio MCP initializes, prepares/builds/verifies, bounds paths, and exposes
   await fs.copyFile(path.join(root,'examples/policy.json'),path.join(workspace,'policy.json'));
   const client=connect(path.join(root,'bin/deepbom-review.mjs'),workspace);clients.push(client);
   const init=await client.request('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'test',version:'1'}});
-  assert.equal(init.serverInfo.version,'0.1.0');
+  assert.equal(init.serverInfo.version,'0.1.1');
   const tools=(await client.request('tools/list')).tools;
   assert.equal(tools.find(x=>x.name==='deepbom_review_build').annotations.readOnlyHint,false);
   assert.equal(tools.find(x=>x.name==='deepbom_review_verify').annotations.readOnlyHint,true);
@@ -40,6 +40,6 @@ test('stdio MCP initializes, prepares/builds/verifies, bounds paths, and exposes
   assert.equal((await client.call('deepbom_review_verify',{bundle:'../outside.zip'})).isError,true);
   assert.equal((await client.call('deepbom_review_build',{request:'request.json',out:'review.zip',include_models:'false'})).isError,true);
   const engine=connect(path.join(root,'bin/deepbom-review.mjs'),workspace,'engine-mcp');clients.push(engine);
-  assert.equal((await engine.request('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'test',version:'1'}})).serverInfo.version,'1.103.0');
+  assert.equal((await engine.request('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'test',version:'1'}})).serverInfo.version,'2.6.7');
   assert.equal((await engine.call('deepbom_audit',{path:'a.onnx',output_format:'envelope'})).isError,undefined);
 });
