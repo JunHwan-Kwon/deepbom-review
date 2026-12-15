@@ -15,7 +15,7 @@ try {
   for(const file of provenance.files) assert.equal(digest(await fs.readFile(path.join(temp,file.path))),file.sha256);
   const cli=path.join(temp,'bin/deepbom-review.mjs');
   const run=args=>JSON.parse(execFileSync(process.execPath,[cli,...args],{encoding:'utf8'}));
-  assert.equal(run(['capabilities']).engine_version,'2.6.7');
+  assert.equal(run(['capabilities']).engine_version,'2.9.0');
   const clock=path.join(temp,'future-clock.mjs');
   await fs.writeFile(clock, "Date.now=()=>Date.parse('2100-01-01');\n");
   const engine=path.join(temp,'node_modules/deepbom/bin/deepbom.mjs');

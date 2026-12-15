@@ -1,6 +1,6 @@
 {
   "name": "deepbom-review",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local, hash-bound model candidate review with DEEPBOM, Olive and MLflow evidence",
   "type": "module",
   "license": "Apache-2.0",
@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "adm-zip": "0.6.1",
-    "deepbom": "2.6.7"
+    "deepbom": "2.9.0"
   },
   "repository": {
     "type": "git",
